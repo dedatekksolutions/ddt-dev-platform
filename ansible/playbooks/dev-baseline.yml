@@ -1,0 +1,7 @@
+---
+- name: Apply DDT developer baseline
+  hosts: dev_hosts
+  become: true
+
+  roles:
+    - dev_baseline

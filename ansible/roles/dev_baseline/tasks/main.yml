@@ -1,0 +1,12 @@
+---
+- name: Install baseline development packages
+  ansible.builtin.apt:
+    name:
+      - git
+      - curl
+      - ca-certificates
+      - openssh-client
+      - build-essential
+      - vim
+    state: present
+    update_cache: true

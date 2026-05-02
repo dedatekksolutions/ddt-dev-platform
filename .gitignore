@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+.vault-pass
+
+# SSH private keys
+id_*
+!id_*.pub
+
+# Local/editor state
+.cache/
+tmp/
+.DS_Store
+.vscode/
+
+# Ansible
+*.retry
+
+# Logs
+*.log
